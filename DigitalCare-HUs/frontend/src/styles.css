@@ -1,0 +1,76 @@
+:root {
+  --plum-900: #2e2545;
+  --plum-800: #3a2f57;
+  --plum-700: #4a3a6e;
+  --plum-600: #5e4a86;
+  --plum-500: #7257a3;
+  --plum-400: #8a6fbf;
+  --lilac-300: #b29ad6;
+  --lilac-200: #d4c5ec;
+  --lilac-100: #ece4f7;
+  --cream: #f6f3ee;
+  --paper: #faf8f4;
+  --ink: #1f1830;
+  --muted: #6b6480;
+  --accent: #c9a45c;
+  --white: #ffffff;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Outfit', system-ui, sans-serif;
+
+  --shadow-soft: 0 10px 40px -12px rgba(46, 37, 69, 0.35);
+  --shadow-card: 0 18px 50px -20px rgba(46, 37, 69, 0.45);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+img { display: block; max-width: 100%; }
+a { text-decoration: none; color: inherit; }
+
+.container { width: min(1180px, 92vw); margin-inline: auto; }
+
+.btn {
+  font-family: var(--font-body);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
+  transition: transform 0.18s, box-shadow 0.2s, background 0.2s;
+}
+.btn:active { transform: translateY(1px); }
+.btn--login {
+  background: var(--lilac-100);
+  color: var(--plum-700);
+  padding: 10px 22px;
+  font-size: 0.9rem;
+}
+.btn--login:hover { background: var(--white); box-shadow: 0 6px 18px -6px rgba(0,0,0,0.4); }
+.btn--accent {
+  background: var(--accent);
+  color: var(--plum-900);
+  padding: 13px 30px;
+  font-size: 0.95rem;
+}
+.btn--accent:hover { box-shadow: 0 10px 26px -8px rgba(201,164,92,0.7); transform: translateY(-2px); }
+
+.section-title {
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+  font-weight: 600;
+  color: var(--plum-800);
+  margin-bottom: 56px;
+}
+
+.fade-up { opacity: 0; transform: translateY(26px); animation: fadeUp 0.9s ease forwards; }
+.d1 { animation-delay: 0.1s; }
+.d2 { animation-delay: 0.3s; }
+.d3 { animation-delay: 0.5s; }
+@keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
